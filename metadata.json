@@ -1,0 +1,6 @@
+{
+  "name": "Setu Engineering",
+  "description": "The bridge between complex technical tasks and instant browser-based execution. Client-side developer utilities for JSON/YAML, JWT, Regex, Base64/URL, and Cron.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

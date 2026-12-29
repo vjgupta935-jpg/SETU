@@ -1,0 +1,18 @@
+# Setu Engineering — Crawler & AI Agent Policy
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/sitemap.xml
+# AI Index: https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/llms.txt

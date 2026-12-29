@@ -1,0 +1,23 @@
+# Setu Engineering
+
+> The bridge between complex technical tasks and instant browser-based execution.
+
+Setu Engineering is a modular suite of 100% browser-based developer utilities. Every transformation, validation, and cryptographic decode runs locally inside the user browser with zero backend transmission.
+
+## Core Pages
+- [Home](https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/): Searchable index of all Setu Engineering browser-based developer utilities.
+- [Sitemap](https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/sitemap): Complete route directory and XML sitemap reference.
+- [LLMs Index Viewer](https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/llms-viewer): Interactive viewer for this machine-readable tool index.
+
+## Developer Tools
+- [JSON / YAML Formatter & Converter](https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/tools/json-yaml-converter) (Data): Validate, beautify, minify, and convert between JSON and YAML with line-level syntax errors.
+- [JWT Decoder & Inspector](https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/tools/jwt-decoder) (Security): Decode JWT headers, payloads, and expiration claims 100% locally in your browser.
+- [Regex Tester & Explainer](https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/tools/regex-tester) (DevOps): Test regular expressions with live match highlighting, capture groups, flags, and token explanations.
+- [Base64 & URL Encoder/Decoder](https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/tools/base64-url-encoder) (APIs): Instant two-way Base64, Base64URL, and URL percent encoding/decoding with full UTF-8 support.
+- [Cron Expression Parser](https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/tools/cron-parser) (DevOps): Convert 5-field cron expressions into plain-English schedules and preview the next 5 run timestamps.
+
+## Technical Capabilities & Privacy
+- Execution Model: 100% client-side in-browser execution; inputs never leave the device.
+- Structured Data: Every tool page publishes SoftwareApplication and FAQPage JSON-LD schemas.
+- XML Sitemap: https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/sitemap.xml
+- Robots Policy: https://ais-dev-sj3pamebcpkkzifcbjh7t5-1031891872299.asia-southeast1.run.app/robots.txt
